@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-callout-integrator",
+  "name": "Callout Integrator",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Seamlessly integrates selected text blocks into callouts or quotes while preserving metadata blocks and source links.",
+  "author": "Remyanscar",
+  "isDesktopOnly": false
+}
